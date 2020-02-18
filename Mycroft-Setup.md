@@ -4,6 +4,7 @@
 4. Start up the VM and open Konsole (Terminal).
 5. Install Mycroft (respond 'Yes' to all prompts):
     ```
+       cd ~
        git clone https://github.com/MycroftAI/mycroft-core.git
        cd ~/mycroft-core
        bash dev_setup.sh
