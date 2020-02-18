@@ -19,4 +19,4 @@ To run Mycroft with GUI, open two terminals.
     1. In the first terminal, navigate to `mycroft-core` and run `./start-mycroft.sh`.
     2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
 
-Optional: Install [ROS2](https://index.ros.org/doc/ros2/Installation/Dashing/Linux-Install-Debians/).
+Optional: Install [ROS 2 Dashing Diademata](https://index.ros.org/doc/ros2/Installation/Dashing/Linux-Install-Debians/).
