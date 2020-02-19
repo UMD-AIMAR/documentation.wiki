@@ -4,8 +4,4 @@ Install Colcon: https://index.ros.org/doc/ros2/Tutorials/Colcon-Tutorial/#instal
 
 `sudo apt install python3-colcon-common-extensions`
 
-Install rosdep
-
-`sudo apt-get install python-rosdep`
-
 https://index.ros.org/doc/ros2/Tutorials/Writing-A-Simple-Py-Service-And-Client/
