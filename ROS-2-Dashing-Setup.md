@@ -8,6 +8,9 @@ The C extension '/home/team/ros2_dashing/ros2-linux/lib/python3.6/site-packages/
 To fix it:
 `sudo apt install libpocofoundation50`
 
+To fix another error with the demo, do:
+`sudo apt install python-pip python3-pip python3-setuptools`
+
 Install Colcon: https://index.ros.org/doc/ros2/Tutorials/Colcon-Tutorial/#install-colcon
 
 `sudo apt install python3-colcon-common-extensions`
