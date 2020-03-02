@@ -1,3 +1,4 @@
+Mycroft Core + GUI Setup
 1. Download [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 2. Download [KDE Neon User Edition](https://neon.kde.org/download)
 3. [Create a virtual machine and install KDE Neon](https://linuxhint.com/install-kde-neon-oracle-virtualbox/). 
@@ -20,3 +21,22 @@ To run Mycroft with GUI, open two terminals.
     2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
 
 Optional: Install [ROS 2 Dashing Diademata](https://index.ros.org/doc/ros2/Installation/Dashing/Linux-Install-Debians/).
+
+Wake Word Setup: https://mycroft-ai.gitbook.io/docs/using-mycroft-ai/customizations/wake-word
+
+mycroft.conf:
+```
+{
+  "max_allowed_core_version": 19.8,
+  "listener": {
+    "wake_word": "aimar"
+  },
+  "hotwords": {
+    "aimar": {
+      "module": "pocketsphinx",
+      "phonemes": "EY M AA R .",
+      "threshold": 1e-18
+    }
+  }
+}
+```
