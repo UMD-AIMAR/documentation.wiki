@@ -16,6 +16,10 @@ Mycroft Core + GUI Setup
        bash dev_setup.sh
     ```
 
+When running mycroft-core for the first time, you will be prompted to register your device at home.mycroft.ai.
+
+For AIMAR members: use the account umdaimar@gmail.com - ask a team member for the password.
+
 To run Mycroft with GUI, open two terminals. 
     1. In the first terminal, navigate to `mycroft-core` and run `./start-mycroft.sh`.
     2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
