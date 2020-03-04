@@ -21,9 +21,9 @@ When running mycroft-core for the first time, you will be prompted to register y
 For AIMAR members: use the account umdaimar@gmail.com - ask a team member for the password.
 
 To run Mycroft with GUI, open two terminals. 
-    1. In the first terminal, navigate to `mycroft-core` and run `./start-mycroft.sh debug`.
-    2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
-    3. To close, mycroft-core, press Ctrl+C. Then run `./stop-mycroft.sh`
+1. In the first terminal, navigate to `mycroft-core` and run `./start-mycroft.sh debug`.
+2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
+3. To close, mycroft-core, press Ctrl+C. Then run `./stop-mycroft.sh`
 
 Optional: Install [ROS 2 Dashing Diademata](https://index.ros.org/doc/ros2/Installation/Dashing/Linux-Install-Debians/).
 
