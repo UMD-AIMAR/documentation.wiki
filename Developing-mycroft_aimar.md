@@ -21,4 +21,5 @@ Add the following paths:
 ```
 sudo . venv-activate.sh
 python -m pip install numpy
+mycroft-venv-deactivate
 ```
