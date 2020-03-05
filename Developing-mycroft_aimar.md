@@ -33,4 +33,4 @@ mycroft-venv-deactivate
 
 **Unable to remove read-only status**
 
-This happens if you accidentally ran mycroft-core while in a root shell (`sudo -s`) - this changes ownership of all the files to the root user. You can change ownership back to yourself by running `./start-mycroft.sh`.
+This happens if you accidentally ran mycroft-core while in a root shell. Mycroft changes ownership of all the files to the user who runs `./start-mycroft.sh`. You can change ownership back to yourself by starting a fresh terminal and running `./start-mycroft.sh`.
