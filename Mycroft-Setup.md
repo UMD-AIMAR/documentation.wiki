@@ -25,8 +25,6 @@ To run Mycroft with GUI, open two terminals.
 2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
 3. To close, mycroft-core, press Ctrl+C. Then run `./stop-mycroft.sh`
 
-Optional: Install [ROS 2 Dashing Diademata](https://index.ros.org/doc/ros2/Installation/Dashing/Linux-Install-Debians/).
-
 Wake Word Setup: https://mycroft-ai.gitbook.io/docs/using-mycroft-ai/customizations/wake-word
 
 mycroft.conf:
