@@ -1,4 +1,4 @@
-## Adding mycroft-core to Python Interpreter Path
+## Adding mycroft-core to Python Interpreter Path in PyCharm
 
 Open the mycroft_aimar folder in PyCharm.
 
