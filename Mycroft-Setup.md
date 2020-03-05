@@ -29,13 +29,11 @@ To run Mycroft with GUI, open two terminals.
 
 ## Wake Word Setup
 
-Follow the instructions here: https://mycroft-ai.gitbook.io/docs/using-mycroft-ai/customizations/wake-word
-
-Use this `mycroft.conf`:
+Open `~/.mycroft/mycroft.conf` in a text editor. Change it so it looks like this (`max_allowed_core_version` should already be in the file and should not be changed).
 
 ```
 {
-  "max_allowed_core_version": 19.8,
+  "max_allowed_core_version": XX.X,
   "listener": {
     "wake_word": "aimar"
   },
@@ -48,3 +46,5 @@ Use this `mycroft.conf`:
   }
 }
 ```
+
+Now you can wake AIMAR by saying "AIMAR".
