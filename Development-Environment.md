@@ -1,7 +1,16 @@
-## Adding mycroft-core to Python Interpreter Path in PyCharm
+## Opening mycroft_aimar
 
-Open the mycroft_aimar folder in PyCharm.
+Recommended: Download [PyCharm](https://www.jetbrains.com/pycharm/). You can edit the Python files with any text editor you like, but using an IDE (Integrated Development Environment) like PyCharm will make it a lot easier.
+
+1. Open a terminal and run `git clone https://github.com/UMD-AIMAR/mycroft_aimar.git`.
+2. Open PyCharm. From the home screen, choose Open Folder → `~/mycroft_aimar`.
+
+Once you open the project in PyCharm, you'll see a lot of errors and red lines under `import` statements. Follow the next section to fix these.
+
+## Setting up Python Interpreter Paths for mycroft_aimar
 
 Go into File → Settings → Project Settings → Project Interpreter. Open the drop-down list of interpreters and click "Show All...". Then click "Show paths for the selected interpreter". This may be a small icon on the right side bar of the window.
 
-Add the mycroft-core folder to the list of paths.
+Add the following paths:
+- `~/mycroft-core` (or wherever you downloaded mycroft-core)
+- `/opt/ros/dashing/lib/python3.6/site-packages/rclpy/`
