@@ -18,7 +18,7 @@ Add the following paths:
 
 
 ## Installing Dependencies Inside mycroft-core venv 
-When running mycroft-core with mycroft_aimar added in the skills, folder, you may encounter an ImportError. mycroft-core runs inside of a virtual Python environment, which has a set of installed packages. mycroft_aimar requires a few packages that don't come with the mycroft-core installation. You can install them as follows:
+When running mycroft-core with mycroft_aimar added in the skills, folder, you may encounter an ImportError. mycroft-core runs inside of a virtual Python environment, which has a set of pre-installed packages. mycroft_aimar requires a few packages that don't come with pre-installed. You can install them as follows:
 
 ```
 sudo -s
