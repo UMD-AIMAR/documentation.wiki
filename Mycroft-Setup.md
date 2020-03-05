@@ -2,7 +2,7 @@ Mycroft Core + GUI Setup
 1. Download [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 2. Download [KDE Neon User Edition](https://neon.kde.org/download)
 3. [Create a virtual machine and install KDE Neon](https://linuxhint.com/install-kde-neon-oracle-virtualbox/). 
-4. [Install VirtualBox Guest Additions](https://www.linuxuprising.com/2019/01/manual-virtualbox-guest-additions.html) (you should be able to start from step 3). This lets you copy/paste to your VM and resize the VM window.
+4. [Install VirtualBox Guest Additions](https://www.linuxuprising.com/2019/01/manual-virtualbox-guest-additions.html), **starting from step 3**. This lets you copy/paste to your VM and resize the VM window.
 5. Start up the VM and open Konsole (Terminal).
 6. Install Mycroft (respond 'Yes' to all prompts):
     ```
