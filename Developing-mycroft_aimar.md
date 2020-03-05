@@ -28,3 +28,9 @@ sudo -s
 python -m pip install numpy opencv-python
 mycroft-venv-deactivate
 ```
+
+## Possible Bugs
+
+**Unable to remove read-only status**
+
+This happens if you accidentally ran mycroft-core while in a root shell (`sudo -s`) - this changes ownership of all the files to the root user. You can change ownership back to yourself by running `./start-mycroft.sh`.
