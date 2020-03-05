@@ -1,19 +1,22 @@
-Mycroft Core + GUI Setup
+## VirtualBox Setup
+If you use a Windows/MacOS machine, you will need to set up a VM (Virtual Machine) in order to edit and test the mycroft_aimar GUI code.
+
 1. Download [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 2. Download [KDE Neon User Edition](https://neon.kde.org/download)
 3. [Create a virtual machine and install KDE Neon](https://linuxhint.com/install-kde-neon-oracle-virtualbox/). 
 4. [Install VirtualBox Guest Additions](https://www.linuxuprising.com/2019/01/manual-virtualbox-guest-additions.html), **starting from step 3**. This lets you copy/paste to your VM and resize the VM window.
-5. Start up the VM and open Konsole (Terminal).
-6. Install Mycroft (respond 'Yes' to all prompts):
-    ```
-       cd ~
-       git clone https://github.com/MycroftAI/mycroft-core.git
-       cd ~/mycroft-core
-       bash dev_setup.sh
-       git clone https://github.com/MycroftAI/mycroft-gui
-       cd ~/mycroft-gui
-       bash dev_setup.sh
-    ```
+
+## Installing Mycroft (Core and GUI) on the VM
+Open Konsole (Terminal) and run the following commands (respond 'Yes' to all prompts):
+```
+cd ~
+git clone https://github.com/MycroftAI/mycroft-core.git
+cd ~/mycroft-core
+bash dev_setup.sh
+git clone https://github.com/MycroftAI/mycroft-gui
+cd ~/mycroft-gui
+bash dev_setup.sh
+```
 
 When running mycroft-core for the first time, you will be prompted to register your device at home.mycroft.ai.
 
@@ -24,9 +27,12 @@ To run Mycroft with GUI, open two terminals.
 2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
 3. To close, mycroft-core, press Ctrl+C. Then run `./stop-mycroft.sh`
 
-Wake Word Setup: https://mycroft-ai.gitbook.io/docs/using-mycroft-ai/customizations/wake-word
+## Wake Word Setup
 
-mycroft.conf:
+Follow the instructions here: https://mycroft-ai.gitbook.io/docs/using-mycroft-ai/customizations/wake-word
+
+Use this `mycroft.conf`:
+
 ```
 {
   "max_allowed_core_version": 19.8,
