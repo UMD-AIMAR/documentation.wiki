@@ -47,4 +47,4 @@ Open `~/.mycroft/mycroft.conf` in a text editor. Change it so it looks like this
 }
 ```
 
-Now you can wake AIMAR by saying "AIMAR".
+After saving the file, run `mycroft-config reload`. Now you can wake AIMAR by saying "AIMAR".
