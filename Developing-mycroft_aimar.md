@@ -2,8 +2,9 @@
 
 Recommended: Download [PyCharm](https://www.jetbrains.com/pycharm/). You can edit the Python files with any text editor you like, but using an IDE (Integrated Development Environment) like PyCharm will make it a lot easier.
 
-1. Open a terminal and run `git clone https://github.com/UMD-AIMAR/mycroft_aimar.git`.
-2. Open PyCharm. From the home screen, choose Open Folder → `~/mycroft_aimar`.
+1. Open a terminal and navigate to the `skills` folder inside your `mycroft-core` installation.
+2. Run `git clone https://github.com/UMD-AIMAR/mycroft_aimar.git`.
+3. Open PyCharm. From the home screen, choose Open Folder → `~/mycroft_aimar`.
 
 Once you open the project in PyCharm, you'll see a lot of errors and red lines under `import` statements. Follow the next section to fix these.
 
@@ -14,3 +15,10 @@ Go into File → Settings → Project Settings → Project Interpreter. Open the
 Add the following paths:
 - `~/mycroft-core` (or wherever you downloaded mycroft-core)
 - `/opt/ros/dashing/lib/python3.6/site-packages/rclpy/`
+
+
+## Installing Dependencies Inside mycroft-core venv 
+```
+sudo . venv-activate.sh
+python -m pip install numpy
+```
