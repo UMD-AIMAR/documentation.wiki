@@ -1,4 +1,7 @@
 Install ROS 2 Dashing: https://index.ros.org/doc/ros2/Installation/Dashing/Linux-Install-Debians/
+To simulate navigation and use Gazebo, follow instructions to setup the ROS1 bridge.
+Turtlebot3 pacakges require the following packages `pip install catkin_pkg empy lark-parser`
+
 
 There was an error when testing ROS2:
 ```
