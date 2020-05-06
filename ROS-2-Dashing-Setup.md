@@ -42,8 +42,8 @@ Add C:\Qt to path:
 
 Run turtlesim:
 
-'call C:\dev\ros2_dashing\local_setup.bat
-ros2 run turtlesim turtlesim_node'
+`call C:\dev\ros2_dashing\local_setup.bat
+ros2 run turtlesim turtlesim_node`
 
 ### Error notes: 
 On running turtlesim got error:
@@ -56,12 +56,14 @@ intall qt 5.14.2 MSVC 2017 64-bit (from https://www.qt.io/download)
  + Developer and Designer Tools (might not be necessary)
 
 download libegl.dll
+
 https://www.dll-files.com/download/4d2f81c874275b9515daf20caa0c21a7/libegl.dll.html?c=cEMrTTJJM0tJajEvaW9zNmdpcVA4Zz09
+
 added to dll files and registered
 This didn't do anything lol
 
 Add C:\Qt to path
 
-'C:\Qt\5.14.2\msvc2017_64\bin\windeployqt C:\dev\ros2_dashing\Lib\turtlesim\turtlesim_node.exe'
+`C:\Qt\5.14.2\msvc2017_64\bin\windeployqt C:\dev\ros2_dashing\Lib\turtlesim\turtlesim_node.exe`
 
 This fixed it
