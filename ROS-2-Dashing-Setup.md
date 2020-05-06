@@ -31,14 +31,17 @@ Follow [instructions](https://index.ros.org/doc/ros2/Installation/Dashing/Window
 To setup ros in current terminal use: 
 
 `call C:\dev\ros2_dashing\local_setup.bat`
+
 Do this in each terminal for ROS use, or add to startup scripts (somehow)
 
 Setup Qt:
 Intall qt 5.14.2 MSVC 2017 64-bit (from https://www.qt.io/download)
 Add C:\Qt to path:
+
 `C:\Qt\5.14.2\msvc2017_64\bin\windeployqt C:\dev\ros2_dashing\Lib\turtlesim\turtlesim_node.exe`
 
 Run turtlesim:
+
 'call C:\dev\ros2_dashing\local_setup.bat
 ros2 run turtlesim turtlesim_node'
 
@@ -58,5 +61,7 @@ added to dll files and registered
 This didn't do anything lol
 
 Add C:\Qt to path
-C:\Qt\5.14.2\msvc2017_64\bin\windeployqt C:\dev\ros2_dashing\Lib\turtlesim\turtlesim_node.exe
+
+'C:\Qt\5.14.2\msvc2017_64\bin\windeployqt C:\dev\ros2_dashing\Lib\turtlesim\turtlesim_node.exe'
+
 This fixed it
