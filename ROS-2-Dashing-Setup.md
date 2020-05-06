@@ -29,11 +29,12 @@ To fix another error with the demo, do:
 Follow [instructions](https://index.ros.org/doc/ros2/Installation/Dashing/Windows-Install-Binary/) to install ros2 dashing from binaries
 
 To setup ros in current terminal use: 
+
 `call C:\dev\ros2_dashing\local_setup.bat`
 Do this in each terminal for ROS use, or add to startup scripts (somehow)
 
 Setup Qt:
-Intall qt 5.14.2 MSVC 2017 64-bit (from [here](https://www.qt.io/download))
+Intall qt 5.14.2 MSVC 2017 64-bit (from https://www.qt.io/download)
 Add C:\Qt to path:
 `C:\Qt\5.14.2\msvc2017_64\bin\windeployqt C:\dev\ros2_dashing\Lib\turtlesim\turtlesim_node.exe`
 
@@ -41,7 +42,7 @@ Run turtlesim:
 'call C:\dev\ros2_dashing\local_setup.bat
 ros2 run turtlesim turtlesim_node'
 
-## Error notes: 
+### Error notes: 
 On running turtlesim got error:
 qt.qpa.plugin: Could not find the Qt platform plugin "windows" in ""
 This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
