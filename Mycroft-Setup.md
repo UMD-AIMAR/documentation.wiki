@@ -10,11 +10,6 @@ If you use a Windows/MacOS machine, you will need to set up a VM (Virtual Machin
 3. [Create a virtual machine and install KDE Neon](https://linuxhint.com/install-kde-neon-oracle-virtualbox/). 
 4. [Install VirtualBox Guest Additions](https://www.linuxuprising.com/2019/01/manual-virtualbox-guest-additions.html), **starting from step 3**. This lets you copy/paste to your VM and resize the VM window.
 
-```
-sudo apt update
-pkcon upgrade
-```
-
 ## Installing Mycroft (Core and GUI) on the VM
 Open Konsole (Terminal) and run the following commands (respond 'Yes' to all prompts):
 ```
