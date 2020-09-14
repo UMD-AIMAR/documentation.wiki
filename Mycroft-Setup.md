@@ -1,4 +1,6 @@
-Last tested: KDE Neon User Edition, based on Ubuntu 20.04 LTS (Focal Fossa)
+Last tested on 9/14/2020, using:
+- VirtualBox 6.1.14 (Windows)
+- KDE Neon User Edition, based on Ubuntu 20.04 LTS (Focal Fossa)
 
 ## VirtualBox Setup
 If you use a Windows/MacOS machine, you will need to set up a VM (Virtual Machine) in order to edit and test the mycroft_aimar GUI code.
