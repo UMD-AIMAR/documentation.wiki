@@ -13,6 +13,8 @@ cd ~
 git clone https://github.com/MycroftAI/mycroft-core.git
 cd ~/mycroft-core
 bash dev_setup.sh
+
+cd ~
 git clone https://github.com/MycroftAI/mycroft-gui
 cd ~/mycroft-gui
 bash dev_setup.sh
