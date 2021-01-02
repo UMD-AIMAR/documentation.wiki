@@ -4,6 +4,8 @@
 * Download the Ubuntu ISO image and flash it to the pi SD card
 * Install the KDE Plasma desktop environment: https://itsfoss.com/install-kde-on-ubuntu/
 
+* Ubuntu 18.04: cdimage.ubuntu.com/releases/18.04/release/
+
 # Touchscreen (optional)
 * There is a touchscreen currently attached to the pi, but right now the touch capability is not working. You can get it working if you want, or just use a mouse
 * product page: https://www.elecrow.com/hdmi-5-inch-800x480-tft-display-with-automatic-backlight-control.html
