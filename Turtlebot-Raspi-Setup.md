@@ -1,10 +1,7 @@
 # OS Install and KDE Desktop Environment
-* KDE NEON will not work because it is for the x64 archetecture and the pi is arm64. In theory you could build it yourself since it is open source but it is much easier to use an existing pi image and install KDE on top
-* Ubuntu has a build for the pi: https://ubuntu.com/raspberry-pi  download: https://ubuntu.com/download/raspberry-pi
-* Download the Ubuntu ISO image and flash it to the pi SD card
+* Download Ubuntu 18.04 (arm64): cdimage.ubuntu.com/releases/18.04/release/
+* Newest Ubuntu for Pi: https://ubuntu.com/raspberry-pi
 * Install the KDE Plasma desktop environment: https://itsfoss.com/install-kde-on-ubuntu/
-
-* Ubuntu 18.04: cdimage.ubuntu.com/releases/18.04/release/
 
 # Touchscreen (optional)
 * There is a touchscreen currently attached to the pi, but right now the touch capability is not working. You can get it working if you want, or just use a mouse
