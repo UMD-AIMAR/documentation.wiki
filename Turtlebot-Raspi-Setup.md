@@ -1,7 +1,6 @@
 # OS Install and KDE Desktop Environment
-* Download Ubuntu 18.04 (arm64): cdimage.ubuntu.com/releases/18.04/release/
-* Newest Ubuntu for Pi: https://ubuntu.com/raspberry-pi
-* Install the KDE Plasma desktop environment: https://itsfoss.com/install-kde-on-ubuntu/
+* Download Ubuntu 20.04 (arm64): https://ubuntu.com/raspberry-pi
+Desktop environment will be installed when setting up Mycroft.
 
 # Touchscreen (optional)
 * There is a touchscreen currently attached to the pi, but right now the touch capability is not working. You can get it working if you want, or just use a mouse
@@ -20,8 +19,7 @@ reboot
 ```
 
 # Mycroft
-* in theory, we can just follow the instructions from our mycroft setup page: https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
-* hopefully everything is compatible with arm64
+* https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
 
 # ROS
 * not sure what version we want
