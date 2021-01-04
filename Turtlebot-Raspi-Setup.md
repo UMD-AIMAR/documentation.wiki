@@ -22,10 +22,7 @@ reboot
 * https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
 
 # ROS
-* not sure what version we want
-* here is the one for melodic (2nd newest Long Term Support (LTS) version): http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi
-* here is the one for kinetic (3rd newest Long Term Support (LTS) version): http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi
-* could not find a guide for ROS Noetic (newest Long Term Support (LTS) version)
+* https://emanual.robotis.com/docs/en/platform/turtlebot3/sbc_setup/#sbc-setup
 
 # Other
 * the lab computer is not reachable from SSH or remote desktop, so we need to reboot it
