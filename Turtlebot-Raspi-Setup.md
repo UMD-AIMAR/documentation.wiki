@@ -2,6 +2,12 @@
 * Download Ubuntu 20.04 (arm64): https://ubuntu.com/raspberry-pi
 Desktop environment will be installed when setting up Mycroft.
 
+# Mycroft
+* https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
+
+# ROS
+* https://emanual.robotis.com/docs/en/platform/turtlebot3/sbc_setup/#sbc-setup
+
 # Touchscreen (optional)
 * There is a touchscreen currently attached to the pi, but right now the touch capability is not working. You can get it working if you want, or just use a mouse
 * product page: https://www.elecrow.com/hdmi-5-inch-800x480-tft-display-with-automatic-backlight-control.html
@@ -17,12 +23,4 @@ chmod +x Elecrow-LCD5
 sudo ./Elecrow-LCD5
 reboot
 ```
-
-# Mycroft
-* https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
-
-# ROS
-* https://emanual.robotis.com/docs/en/platform/turtlebot3/sbc_setup/#sbc-setup
-
-# Other
 * Secure screen to robot, screen needs power
