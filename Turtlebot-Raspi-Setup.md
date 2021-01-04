@@ -25,7 +25,4 @@ reboot
 * https://emanual.robotis.com/docs/en/platform/turtlebot3/sbc_setup/#sbc-setup
 
 # Other
-* the lab computer is not reachable from SSH or remote desktop, so we need to reboot it
-* we need some way to secure the screen to the robot mechanically
-* the screen also needs 5V power which the pi might be able to provide from its 5V pin, but otherwise it can use USB power
-* if we have trouble installing either Mycroft or ROS, we can use the pre-buit image for it and install the other one on top
+* Secure screen to robot, screen needs power
