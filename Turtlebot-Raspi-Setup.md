@@ -7,6 +7,8 @@ Do a `sudo apt update` and `sudo apt upgrade`.
 
 Disable unattended-upgrades: https://ostechnix.com/how-to-disable-unattended-upgrades-on-ubuntu/
 
+Install lightdm: `sudo apt install lightdm`
+
 # Mycroft
 * https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
 
