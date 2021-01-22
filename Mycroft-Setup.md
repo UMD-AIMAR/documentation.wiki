@@ -32,6 +32,10 @@ To run Mycroft with GUI, open two terminals.
 2. In the other, navigate to `mycroft-gui` and run `mycroft-gui-app`.
 3. To close, mycroft-core, press Ctrl+C. Then run `./stop-mycroft.sh`
 
+## Extra Skill Dependencies
+
+`holidays num2words wikipedia wolframalpha feedparser astral multi_key_dict`
+
 ## Wake Word Setup
 
 Open `~/.mycroft/mycroft.conf` in a text editor. Change it so it looks like this (`max_allowed_core_version` should already be in the file and should not be changed).
