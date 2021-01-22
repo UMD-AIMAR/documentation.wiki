@@ -38,7 +38,7 @@ To run Mycroft with GUI, open two terminals.
 
 ## Wake Word Setup
 
-Open `~/.mycroft/mycroft.conf` in a text editor. Change it so it looks like this (`max_allowed_core_version` should already be in the file and should not be changed).
+Mimic must be locally built in order to use PocketSphinx wake words. Open `~/.mycroft/mycroft.conf` in a text editor. Change it so it looks like this (`max_allowed_core_version` should already be in the file and should not be changed).
 
 ```
 {
