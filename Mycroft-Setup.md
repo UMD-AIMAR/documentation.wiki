@@ -34,7 +34,7 @@ To run Mycroft with GUI, open two terminals.
 
 ## Extra Skill Dependencies
 
-`holidays num2words wikipedia wolframalpha feedparser astral multi_key_dict`
+`holidays num2words wikipedia wolframalpha feedparser astral multi_key_dict timezonefinder mtranslate arrow pyowm`
 
 ## Wake Word Setup
 
