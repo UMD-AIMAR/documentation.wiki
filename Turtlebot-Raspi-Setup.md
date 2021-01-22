@@ -11,7 +11,7 @@ Disable unattended-upgrades: https://ostechnix.com/how-to-disable-unattended-upg
 * https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
 
 # ROS
-* https://emanual.robotis.com/docs/en/platform/turtlebot3/sbc_setup/#sbc-setup
+* "Noetic" tab: https://emanual.robotis.com/docs/en/platform/turtlebot3/sbc_setup/#sbc-setup
 
 # Touchscreen (optional)
 * There is a touchscreen currently attached to the pi, but right now the touch capability is not working. You can get it working if you want, or just use a mouse
