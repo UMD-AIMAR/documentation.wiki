@@ -15,6 +15,8 @@ Install lightdm: `sudo apt install lightdm`
 # ROS
 * "Noetic" tab: https://emanual.robotis.com/docs/en/platform/turtlebot3/sbc_setup/#sbc-setup
 
+https://github.com/stereolabs/zed-ros-wrapper/issues/569
+
 # Touchscreen (optional)
 * There is a touchscreen currently attached to the pi, but right now the touch capability is not working. You can get it working if you want, or just use a mouse
 * product page: https://www.elecrow.com/hdmi-5-inch-800x480-tft-display-with-automatic-backlight-control.html
