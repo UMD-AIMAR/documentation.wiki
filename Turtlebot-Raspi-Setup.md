@@ -1,6 +1,11 @@
 # OS Install and KDE Desktop Environment
 * Download Ubuntu 20.04 (arm64): https://ubuntu.com/raspberry-pi
+
 Desktop environment will be installed when setting up Mycroft.
+
+Do a `sudo apt update` and `sudo apt upgrade`.
+
+Disable unattended-upgrades: https://ostechnix.com/how-to-disable-unattended-upgrades-on-ubuntu/
 
 # Mycroft
 * https://github.com/UMD-AIMAR/documentation/wiki/Mycroft-Setup
