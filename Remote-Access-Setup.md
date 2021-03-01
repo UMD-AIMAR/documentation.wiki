@@ -2,6 +2,7 @@
 https://askubuntu.com/questions/795703/chrome-remote-desktop-access-to-headless-ubuntu-server-16-04-machine
 https://researchxuyc.wordpress.com/2014/07/30/to-show-the-same-display-session-in-ubuntu-by-chrome-remote-desktop/
 https://www.techrepublic.com/article/how-to-start-stop-and-restart-services-in-linux/
+https://support.google.com/chrome/forum/AAAAP1KN0B0LJgIh-IJ9Lk/?hl=en&gpf=%23!topic%2Fchrome%2FLJgIh-IJ9Lk
 
 ## XRDP Remote Desktop (Also installs SSH and some utility packages)
 ```
